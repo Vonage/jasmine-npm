@@ -28,7 +28,7 @@
     "README.md"
   ],
   "dependencies": {
-    "glob": "^7.1.4",
+    "glob": "^8.0.1",
     "jasmine-core": "https://github.com/v-kpheng/jasmine.git#electron-missing-jasmineFile"
   },
   "bin": "./bin/jasmine.js",
